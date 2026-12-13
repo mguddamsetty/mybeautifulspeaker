@@ -1,16 +1,16 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header_dark.svg">
-  <img src="assets/header.svg" width="100%" alt="Portable speaker. An LM386 audio amplifier in a 3D printed enclosure, built on protoboard and on a custom PCB.">
+  <img src="assets/header.svg" width="100%" alt="Portable speaker. Mahatru Guddamsetty, University of California, San Diego. A 9 V speaker with an LM386 amplifier and a 3D printed enclosure.">
 </picture>
 
 [Materials](docs/materials.md) &nbsp;·&nbsp; [Amplifier circuit](#amplifier-circuit) &nbsp;·&nbsp; [Protoboard](#protoboard-implementation) &nbsp;·&nbsp; [Custom PCB](#custom-pcb-implementation) &nbsp;·&nbsp; [Enclosure](#enclosure) &nbsp;·&nbsp; [Project PDF](docs/speaker.pdf)
 
 <img src="assets/assembly.png" width="52%" alt="Assembled speaker with a cream chevron grille and purple housing"> <img src="assets/exploded.png" width="46%" alt="Exploded view showing all five enclosure parts">
 
-[**Download the interactive assembly**](https://github.com/mguddamsetty/mybeautifulspeaker/raw/refs/heads/main/cad/viewer.zip)
-<br><sub>Extract the archive and open <code>enclosure.html</code> in a browser. Drag to rotate, move the separation slider or hide individual parts.</sub>
+[**Open interactive 3D viewer**](cad/speaker.stl) &nbsp;·&nbsp; [Download the color viewer](https://github.com/mguddamsetty/mybeautifulspeaker/raw/refs/heads/main/cad/viewer.zip)
+<br><sub>Rotate the assembly directly on GitHub. To separate or hide parts, extract the color viewer and open <code>enclosure.html</code> in a browser.</sub>
 
-I made this largely for fun. I built the same amplifier on a soldered protoboard and a custom PCB.
+I made this largely for fun.
 
 | | Protoboard implementation | Custom PCB implementation |
 |:---|:---|:---|
@@ -95,8 +95,8 @@ The base and pillars support the front and rear walls. The grille seats in the f
 
 The viewer uses the five original STL meshes from Onshape. I aligned the lid and grille to their seats and applied the colors of the printed build. The original export positions are preserved in the STL archive.
 
-[Original STL files](cad/assembly.zip) &nbsp;·&nbsp; [Interactive viewer](cad/viewer.zip)
+[Original STL files](cad/assembly.zip) &nbsp;·&nbsp; [Interactive viewer](cad/speaker.stl)
 
 <br>
 
-<sub>**Mahatru Guddamsetty** &nbsp;·&nbsp; Electrical and mechanical design</sub>
+<sub>**Mahatru Guddamsetty** &nbsp;·&nbsp; University of California, San Diego</sub>
