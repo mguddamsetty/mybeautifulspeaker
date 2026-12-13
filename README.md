@@ -1,6 +1,6 @@
 # Portable speaker
 
-A portable speaker with an LM386 amplifier in a 3D printed enclosure.
+A portable speaker with an LM386 amplifier in a 3D printed enclosure. I made this largely for fun.
 
 <img src="assets/assembly.png" width="52%" alt="Assembled speaker with a cream chevron grille and purple housing"> <img src="assets/exploded.png" width="46%" alt="Exploded view showing all five enclosure parts">
 
